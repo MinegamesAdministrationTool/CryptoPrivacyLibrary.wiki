@@ -1,4 +1,6 @@
 HashAlgorithms Function Example:
+        
+        using CryptoPrivacy;
 
         private void button1_Click(object sender, EventArgs e)
         {
@@ -8,6 +10,8 @@ HashAlgorithms Function Example:
         }
 
 and a to Hash a file you can use:
+
+        using CryptoPrivacy;
 
         private void button1_Click(object sender, EventArgs e)
         {
