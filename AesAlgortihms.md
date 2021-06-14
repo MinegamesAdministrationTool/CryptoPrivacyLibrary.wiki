@@ -1,5 +1,7 @@
 AesAlgorithms File Encryption Example:
 
+    using CryptoPrivacy;
+
     private void button1_Click(object sender, EventArgs e)
     {
         AesAlgorithms FileEncryption = new AesAlgorithms();
@@ -7,6 +9,8 @@ AesAlgorithms File Encryption Example:
     }
 
 AesAlgorithms Text Encryption Example:
+
+    using CryptoPrivacy;
 
     private void button1_Click(object sender, EventArgs e)
     {
